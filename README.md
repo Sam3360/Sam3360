@@ -56,11 +56,33 @@ const samarth = {
 </p>
 
 <p align="center">
-  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=Sam3360&langs_count=15&theme=transparent">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Sam3360&langs_count=15&theme=transparent" />
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=Sam3360&langs_count=3&theme=transparent">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Sam3360&langs_count=5&theme=transparent" />
   </a>
 </p>
 
+
 ---
 
+## ☕ Support My Work
+
+If you find my projects useful, consider supporting my work! Every bit of support helps me keep building and improving.
+
+<p align="center">
+  <a href="https://github.com/sponsors/Sam3360">
+    <img src="https://img.shields.io/badge/GitHub_Sponsors-D986A5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Sponsors" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://buymeacoffee.com/sam3360">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-E5BD55?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Buy Me a Coffee" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://buymeatea.in/sam3360">
+    <img src="https://img.shields.io/badge/Buy_Me_a_Tea-B99A3B?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Buy Me a Tea" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://kulhad.co/sam3360">
+    <img src="https://kulhad.co/api/button.png?text=Buy%20me%20a%20kulhad&amp;color=%238E3414" alt="Buy Me a Kulhad" height="28" />
+  </a>
+</p>
 
