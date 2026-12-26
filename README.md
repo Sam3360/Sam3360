@@ -57,7 +57,7 @@ const samarth = {
 
 <p align="center">
   <a href="https://github-stats-extended.vercel.app/api/top-langs?username=Sam3360&langs_count=3&theme=transparent">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Sam3360&langs_count=5&theme=transparent" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Sam3360&langs_count=3&theme=transparent" />
   </a>
 </p>
 
