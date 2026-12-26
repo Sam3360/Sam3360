@@ -52,13 +52,16 @@ const samarth = {
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Sam3360&theme=tokyonight" height="165" />
-</p>
-
-<p align="center">
-  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=Sam3360&langs_count=3&theme=transparent">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Sam3360&langs_count=3&theme=transparent" />
-  </a>
+  <table align="center">
+    <tr>
+      <td align="center">
+        <img src="https://streak-stats.demolab.com/?user=Sam3360&theme=tokyonight" height="165" />
+      </td>
+      <td align="center">
+        <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Sam3360&langs_count=3&theme=transparent" height="165" />
+      </td>
+    </tr>
+  </table>
 </p>
 
 
