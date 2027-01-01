@@ -81,7 +81,7 @@ If you find my projects useful, consider supporting my work! Every bit of suppor
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://buymeachai.in/sam3360">
-    <img src="https://img.shields.io/badge/Buy_Me_a_Tea-B99A3B?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Buy Me a Tea" />
+    <img src="https://img.shields.io/badge/Buy_Me_a_Chai-B99A3B?style=for-the-badge&logo=buymeacoffee&logoColor=white" alt="Buy Me a Tea" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://kulhad.co/sam3360">
